@@ -74,6 +74,7 @@ Markdown を正本として、GitHub Pages での Web 公開と、GitHub Actions
 │       └── print.css             # A4 印刷・PDF 出力用スタイルシート
 ├── .textlintrc.json              # textlint ルール設定ファイル
 ├── dist/                         # 生成された PDF / プレビュー用 HTML（.gitignore 対象）
+├── LICENSE                       # ライセンス（コードは MIT / docs/ は All Rights Reserved）
 ├── package.json
 └── README.md
 ```
@@ -202,3 +203,14 @@ AI アシスタント向けに、ドキュメント校閲用の Agent Skill ([`.
 - `SECRET_HIGHSCHOOL`: 高校名・学科（例: `〇〇県立△△高等学校 情報処理科`）
 - `SECRET_UNIVERSITY`: 大学名・学部学科（例: `〇〇大学 △△学部 □□学科`）
 - `SECRET_COMPANY`: 会社名（例: `株式会社〇〇`）
+
+---
+
+## ライセンス
+
+このリポジトリは、コード部分と個人の文章コンテンツでライセンスを分けています。詳細は [`LICENSE`](LICENSE) を参照してください。
+
+- **コード・スクリプト・設定ファイル（`docs/` を除く）**: [MIT License](LICENSE)
+  - `scripts/`、`.github/`、`.agents/`、各種設定ファイルなどは、ライセンス表記を残すことで自由に再利用・改変できます。
+- **個人コンテンツ（`docs/` 配下）**: All Rights Reserved（無断転載・複製・改変禁止）
+  - 自己紹介・職務経歴書・履歴書・スキル詳細などの文章は MIT ライセンスの対象外です。
