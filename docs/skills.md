@@ -123,6 +123,7 @@ title: "スキル詳細・習熟度"
 | **Pydantic** | ・Lambda + Python 構築時における各種データの型の保証<br>・LLM応答出力時におけるStructured Outputsの利用<br>・クリーンアーキテクチャ適用時におけるドメインモデル構築<br>・AWS CodeArtifactを用いた共通スキーマパッケージの構築・社内配布（validator, computed_field, Annotated を活用） | ・`create_model` を用いた動的なモデル生成（基本はスキーマが確定している設計・運用が中心） |
 | **JavaScript / TypeScript** | ・AWS Lambda（Node.js / TypeScript）を用いたサーバーレスAPIの構築<br>・Google Apps Script としての利用<br>・軽微なフロントエンドの改修 | ・React、Vue.js 等のモダンフレームワーク（バックエンド・インフラが中心であり、フロントエンドは専門外） |
 | **PHP** | ・新卒入社時の社内システム改修で利用（CodeIgniter） | ・Laravel 等のモダンフレームワークを用いた開発経験 |
+| **dbt** | ・個人開発での実装・学習経験 | ・実務経験なし |
 | **Django** | ・個人開発での実装・学習経験 | ・実務経験なし |
 | **Java** | ・学生時代の学習経験 | ・実務経験なし |
 | **C言語** | ・学生時代の学習経験 | ・実務経験なし |
